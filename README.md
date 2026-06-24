@@ -1,12 +1,12 @@
-# **Welcome to my Programming Portfolio ^_^**   
+# **Welcome to my Programming Portfolio ^_^**
 
-I'll be posting my projects here as well as providing detailed descriptions and rationale.
-       
-Projects will be predominately C based, as I am currently trying to learn it for my first major project.
-
-This website is a little empty -_- , I'll update it when I get a foothold on my project.
+This website is empty, any future projects will be linked here.
 
 ----------------------------------------------------------------------------
-**Thank you for visiting this website,**     
+**Despite the desolate state of this website, thank you for taking the time to visit it.**
+
+------------
+
+***Kind Regards,***
 
 ***Ali Elfeki*** 
