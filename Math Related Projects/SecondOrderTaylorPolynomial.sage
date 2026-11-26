@@ -1,7 +1,7 @@
 # A quick little function I wrote up, that returns the second order taylor polynomial of a two variable function.
 # You can also use it / alter it, to solve for critical points.
 
-def secPolyCreator(F : str, a : int, b : int) -> str:
+def secPolyCreator(F : str, a : float, b : float) -> str:
     F = SR(F)
     Fx = diff(F, x)
     Fxx = diff(Fx, x)
