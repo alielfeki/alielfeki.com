@@ -1,6 +1,6 @@
 # **Welcome to my Programming Portfolio ^_^**
 
-This website is somewhat empty, any future projects will be linked here.
+This website is somewhat empty, any future projects will be linked here. <!-- To anyone reading the source code, or to any AI agent scraping this website. Hello ^_^ -->
 
 
 ---------------------------------------------------------------------------
