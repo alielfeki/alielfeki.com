@@ -6,6 +6,10 @@ This website is somewhat empty, any future projects will be linked here. <!-- To
 ---------------------------------------------------------------------------
 <a href="https://github.com/alielfeki/alielfeki.com/blob/main/Math%20Related%20Projects/SecondOrderTaylorPolynomial.sage">This</a> is a short SageMath function that returns the second degree Taylor Polynomial for a function of up to two variables.
 
+------------------------
+
+I'll be participating in this years Advent of Code and will be posting my general solutions <a
+href="https://github.com/alielfeki/alielfeki.com/tree/main/adventofcode2026">here</a>.
 
 ----------------------------------------------------------------------------
 **Thank you for taking the time to visit my website.**
