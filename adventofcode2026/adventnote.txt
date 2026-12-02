@@ -1,0 +1,1 @@
+These are my general solutions to the 2026 Advent of Code. As per the guidelines, none of the problem text nor the puzzle inputs themselves are hosted here.
